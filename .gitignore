@@ -47,3 +47,20 @@ db.sqlite3
 # OS-specific files
 .DS_Store
 Thumbs.db
+
+cat > .gitignore << 'EOF'
+# Node/React
+node_modules/
+build/
+.env
+
+# Python/Django
+__pycache__/
+*.pyc
+env/
+venv/
+*.sqlite3
+
+# VSCode
+.vscode/
+EOF
